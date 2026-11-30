@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "note": "Illustrative associations; ISO 3166-1 alpha-3 country codes, ATA as a geographic region. Not exhaustive.",
+  "items": [
+    {
+      "category": "animals",
+      "id": "red_fox",
+      "countries": [
+        "HUN",
+        "GBR",
+        "DEU",
+        "FRA",
+        "CAN",
+        "USA",
+        "JPN"
+      ]
+    },
+    {
+      "category": "animals",
+      "id": "hedgehog",
+      "countries": [
+        "HUN",
+        "POL",
+        "ROU",
+        "UKR"
+      ]
+    },
+    {
+      "category": "animals",
+      "id": "koala",
+      "countries": [
+        "AUS"
+      ]
+    }
+  ]
+}

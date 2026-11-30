@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132720">
+  <title>Sunmeadow · Content Hosting</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <img src="./sunmeadow.webp" alt="" width="1280" height="960" fetchpriority="high">
+      <div class="hero-copy">
+        <p class="kicker">Sunmeadow</p>
+        <h1>Content hosting</h1>
+        <p>Play the PixiJS game and see where it loads its artwork and reward data.</p>
+        <nav aria-label="Game modes">
+          <a id="village" class="primary" href="./game/">Play Sunmeadow</a>
+          <a id="night" href="./game/?level=night-shift">Night Shift</a>
+        </nav>
+      </div>
+    </header>
+    <section class="source" aria-labelledby="source-title">
+      <div>
+        <h2 id="source-title">Content source</h2>
+        <p>Use the bundled files or enter a hosted <code>/content/</code> URL.</p>
+      </div>
+      <form id="source-form">
+        <label for="source-url">Content folder URL</label>
+        <div class="input-row">
+          <input id="source-url" type="url" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://your-project.web.app/content/">
+          <button type="submit">Load content</button>
+          <button type="button" id="use-bundled" class="quiet">Use bundled</button>
+        </div>
+      </form>
+      <p id="status" role="status">Loading content…</p>
+      <ul id="files" aria-label="Loaded files" hidden></ul>
+    </section>
+    <section aria-labelledby="album-title">
+      <div class="album-heading">
+        <h2 id="album-title">Reward album</h2>
+        <span id="album-category" lang="hu"></span>
+      </div>
+      <div id="rewards" class="rewards" lang="hu"></div>
+    </section>
+    <noscript>This prototype needs JavaScript to load hosted content.</noscript>
+  </main>
+</body>
+</html>

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "category": "animals",
+  "title": "Állatvilág",
+  "items": [
+    {
+      "id": "red_fox",
+      "name": "Vörös róka",
+      "scientificName": "Vulpes vulpes",
+      "icon": "🦊",
+      "group": "Emlős",
+      "region": "Európa, Ázsia, Észak-Amerika",
+      "habitat": "Erdők és mezők",
+      "diet": "Mindenevő",
+      "rarity": "gyakori",
+      "fact": "A róka a hó alatt mozgó rágcsálókat is meghallhatja.",
+      "description": "A bozontos farok segít az egyensúlyozásban és a hideg elleni védekezésben.",
+      "unlocked": true,
+      "unlockHint": "Teljesíts további kihívásokat!"
+    },
+    {
+      "id": "hedgehog",
+      "name": "Keleti sün",
+      "scientificName": "Erinaceus roumanicus",
+      "icon": "🦔",
+      "group": "Emlős",
+      "region": "Közép- és Kelet-Európa",
+      "habitat": "Kertek és erdőszélek",
+      "diet": "Rovarok, férgek",
+      "rarity": "gyakori",
+      "fact": "Veszély esetén tüskés gombóccá gömbölyödik.",
+      "description": "Télen nyugalmi állapotba kerülhet.",
+      "unlocked": true,
+      "unlockHint": "Teljesíts további kihívásokat!"
+    },
+    {
+      "id": "koala",
+      "name": "Koala",
+      "scientificName": "Phascolarctos cinereus",
+      "icon": "🐨",
+      "group": "Emlős",
+      "region": "Ausztrália",
+      "habitat": "Eukaliptuszerdők",
+      "diet": "Növényevő",
+      "rarity": "gyakori",
+      "fact": "A koala főként eukaliptuszleveleket eszik.",
+      "description": "A Sunmeadow játék főhősének illusztrált kártyája.",
+      "imagePath": "images/koala.png",
+      "unlocked": true,
+      "unlockHint": "Teljesíts további kihívásokat!"
+    }
+  ]
+}

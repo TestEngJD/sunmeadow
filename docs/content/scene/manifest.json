@@ -1,0 +1,1694 @@
+{
+  "width": 1448,
+  "height": 1086,
+  "layers": [
+    {
+      "id": "terrain-1344-960",
+      "x": 1344,
+      "y": 960,
+      "width": 104,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-960",
+      "x": 1152,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-960",
+      "x": 960,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-960",
+      "x": 768,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-960",
+      "x": 576,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-960",
+      "x": 384,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-960",
+      "x": 192,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-960",
+      "x": 0,
+      "y": 960,
+      "width": 192,
+      "height": 126,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1344-768",
+      "x": 1344,
+      "y": 768,
+      "width": 104,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-768",
+      "x": 1152,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-768",
+      "x": 960,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-768",
+      "x": 768,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-768",
+      "x": 576,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-768",
+      "x": 384,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-768",
+      "x": 192,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-768",
+      "x": 0,
+      "y": 768,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1344-576",
+      "x": 1344,
+      "y": 576,
+      "width": 104,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-576",
+      "x": 1152,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-576",
+      "x": 960,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-576",
+      "x": 768,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-576",
+      "x": 576,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-576",
+      "x": 384,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-576",
+      "x": 192,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-576",
+      "x": 0,
+      "y": 576,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1344-384",
+      "x": 1344,
+      "y": 384,
+      "width": 104,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-384",
+      "x": 1152,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-384",
+      "x": 960,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-384",
+      "x": 768,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-384",
+      "x": 576,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-384",
+      "x": 384,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-384",
+      "x": 192,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-384",
+      "x": 0,
+      "y": 384,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1344-192",
+      "x": 1344,
+      "y": 192,
+      "width": 104,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-192",
+      "x": 1152,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-192",
+      "x": 960,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-192",
+      "x": 768,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-192",
+      "x": 576,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-192",
+      "x": 384,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-192",
+      "x": 192,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-192",
+      "x": 0,
+      "y": 192,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1344-0",
+      "x": 1344,
+      "y": 0,
+      "width": 104,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-1152-0",
+      "x": 1152,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-960-0",
+      "x": 960,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-768-0",
+      "x": 768,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-576-0",
+      "x": 576,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-384-0",
+      "x": 384,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-192-0",
+      "x": 192,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "terrain-0-0",
+      "x": 0,
+      "y": 0,
+      "width": 192,
+      "height": 192,
+      "source": "observed terrain with localized source-supported footprint continuation"
+    },
+    {
+      "id": "inn",
+      "x": 0,
+      "y": 65,
+      "width": 387,
+      "height": 336,
+      "points": [
+        [
+          0,
+          145
+        ],
+        [
+          40,
+          103
+        ],
+        [
+          119,
+          103
+        ],
+        [
+          118,
+          80
+        ],
+        [
+          149,
+          80
+        ],
+        [
+          149,
+          102
+        ],
+        [
+          238,
+          65
+        ],
+        [
+          269,
+          65
+        ],
+        [
+          384,
+          194
+        ],
+        [
+          359,
+          213
+        ],
+        [
+          363,
+          282
+        ],
+        [
+          386,
+          304
+        ],
+        [
+          377,
+          363
+        ],
+        [
+          324,
+          398
+        ],
+        [
+          218,
+          399
+        ],
+        [
+          205,
+          379
+        ],
+        [
+          28,
+          400
+        ],
+        [
+          0,
+          375
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "guild",
+      "x": 34,
+      "y": 394,
+      "width": 394,
+      "height": 277,
+      "points": [
+        [
+          34,
+          505
+        ],
+        [
+          75,
+          416
+        ],
+        [
+          173,
+          416
+        ],
+        [
+          225,
+          394
+        ],
+        [
+          274,
+          399
+        ],
+        [
+          427,
+          499
+        ],
+        [
+          406,
+          520
+        ],
+        [
+          411,
+          589
+        ],
+        [
+          386,
+          636
+        ],
+        [
+          275,
+          666
+        ],
+        [
+          174,
+          670
+        ],
+        [
+          132,
+          647
+        ],
+        [
+          48,
+          628
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "market",
+      "x": 940,
+      "y": 421,
+      "width": 449,
+      "height": 211,
+      "points": [
+        [
+          951,
+          473
+        ],
+        [
+          1005,
+          454
+        ],
+        [
+          1026,
+          421
+        ],
+        [
+          1094,
+          422
+        ],
+        [
+          1127,
+          429
+        ],
+        [
+          1267,
+          423
+        ],
+        [
+          1267,
+          454
+        ],
+        [
+          1311,
+          451
+        ],
+        [
+          1369,
+          467
+        ],
+        [
+          1388,
+          488
+        ],
+        [
+          1367,
+          510
+        ],
+        [
+          1370,
+          581
+        ],
+        [
+          1330,
+          619
+        ],
+        [
+          1176,
+          631
+        ],
+        [
+          1034,
+          620
+        ],
+        [
+          940,
+          603
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "smithy",
+      "x": 1026,
+      "y": 600,
+      "width": 422,
+      "height": 323,
+      "points": [
+        [
+          1026,
+          722
+        ],
+        [
+          1110,
+          690
+        ],
+        [
+          1171,
+          636
+        ],
+        [
+          1299,
+          600
+        ],
+        [
+          1384,
+          628
+        ],
+        [
+          1409,
+          600
+        ],
+        [
+          1437,
+          610
+        ],
+        [
+          1448,
+          640
+        ],
+        [
+          1448,
+          921
+        ],
+        [
+          1364,
+          922
+        ],
+        [
+          1290,
+          901
+        ],
+        [
+          1196,
+          916
+        ],
+        [
+          1067,
+          887
+        ],
+        [
+          1026,
+          835
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "mill",
+      "x": 1018,
+      "y": 15,
+      "width": 203,
+      "height": 211,
+      "points": [
+        [
+          1018,
+          94
+        ],
+        [
+          1047,
+          29
+        ],
+        [
+          1095,
+          15
+        ],
+        [
+          1125,
+          24
+        ],
+        [
+          1154,
+          72
+        ],
+        [
+          1195,
+          99
+        ],
+        [
+          1206,
+          180
+        ],
+        [
+          1220,
+          205
+        ],
+        [
+          1166,
+          225
+        ],
+        [
+          1074,
+          225
+        ],
+        [
+          1033,
+          193
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "fountain",
+      "x": 576,
+      "y": 49,
+      "width": 236,
+      "height": 265,
+      "points": [
+        [
+          590,
+          104
+        ],
+        [
+          625,
+          91
+        ],
+        [
+          651,
+          67
+        ],
+        [
+          672,
+          49
+        ],
+        [
+          696,
+          49
+        ],
+        [
+          718,
+          72
+        ],
+        [
+          733,
+          96
+        ],
+        [
+          768,
+          103
+        ],
+        [
+          795,
+          141
+        ],
+        [
+          789,
+          209
+        ],
+        [
+          811,
+          249
+        ],
+        [
+          789,
+          290
+        ],
+        [
+          739,
+          312
+        ],
+        [
+          638,
+          313
+        ],
+        [
+          596,
+          292
+        ],
+        [
+          576,
+          267
+        ],
+        [
+          586,
+          235
+        ],
+        [
+          592,
+          190
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "bridge",
+      "x": 812,
+      "y": 343,
+      "width": 185,
+      "height": 115,
+      "points": [
+        [
+          812,
+          405
+        ],
+        [
+          828,
+          370
+        ],
+        [
+          851,
+          351
+        ],
+        [
+          884,
+          343
+        ],
+        [
+          929,
+          348
+        ],
+        [
+          959,
+          371
+        ],
+        [
+          996,
+          393
+        ],
+        [
+          993,
+          441
+        ],
+        [
+          980,
+          457
+        ],
+        [
+          950,
+          442
+        ],
+        [
+          928,
+          425
+        ],
+        [
+          896,
+          421
+        ],
+        [
+          867,
+          429
+        ],
+        [
+          842,
+          447
+        ],
+        [
+          816,
+          447
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "cherry",
+      "x": 329,
+      "y": 0,
+      "width": 242,
+      "height": 178,
+      "points": [
+        [
+          346,
+          20
+        ],
+        [
+          378,
+          0
+        ],
+        [
+          507,
+          0
+        ],
+        [
+          562,
+          44
+        ],
+        [
+          570,
+          83
+        ],
+        [
+          548,
+          115
+        ],
+        [
+          513,
+          137
+        ],
+        [
+          476,
+          148
+        ],
+        [
+          473,
+          175
+        ],
+        [
+          446,
+          177
+        ],
+        [
+          436,
+          160
+        ],
+        [
+          398,
+          137
+        ],
+        [
+          365,
+          109
+        ],
+        [
+          336,
+          90
+        ],
+        [
+          329,
+          52
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "tree",
+      "x": 1319,
+      "y": 307,
+      "width": 129,
+      "height": 181,
+      "points": [
+        [
+          1360,
+          324
+        ],
+        [
+          1401,
+          307
+        ],
+        [
+          1448,
+          324
+        ],
+        [
+          1448,
+          485
+        ],
+        [
+          1413,
+          487
+        ],
+        [
+          1364,
+          469
+        ],
+        [
+          1348,
+          432
+        ],
+        [
+          1343,
+          399
+        ],
+        [
+          1319,
+          380
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "noticeboard",
+      "x": 375,
+      "y": 526,
+      "width": 106,
+      "height": 130,
+      "points": [
+        [
+          375,
+          548
+        ],
+        [
+          426,
+          526
+        ],
+        [
+          442,
+          530
+        ],
+        [
+          478,
+          551
+        ],
+        [
+          480,
+          619
+        ],
+        [
+          461,
+          625
+        ],
+        [
+          459,
+          653
+        ],
+        [
+          443,
+          655
+        ],
+        [
+          442,
+          624
+        ],
+        [
+          402,
+          628
+        ],
+        [
+          398,
+          650
+        ],
+        [
+          384,
+          650
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "hero",
+      "x": 665,
+      "y": 489,
+      "width": 88,
+      "height": 97,
+      "points": [
+        [
+          665,
+          512
+        ],
+        [
+          669,
+          498
+        ],
+        [
+          682,
+          489
+        ],
+        [
+          699,
+          491
+        ],
+        [
+          708,
+          497
+        ],
+        [
+          724,
+          489
+        ],
+        [
+          740,
+          493
+        ],
+        [
+          750,
+          507
+        ],
+        [
+          752,
+          524
+        ],
+        [
+          742,
+          539
+        ],
+        [
+          736,
+          546
+        ],
+        [
+          745,
+          556
+        ],
+        [
+          746,
+          574
+        ],
+        [
+          735,
+          583
+        ],
+        [
+          716,
+          585
+        ],
+        [
+          696,
+          583
+        ],
+        [
+          684,
+          574
+        ],
+        [
+          677,
+          572
+        ],
+        [
+          678,
+          559
+        ],
+        [
+          684,
+          548
+        ],
+        [
+          676,
+          540
+        ],
+        [
+          667,
+          528
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "innkeeper",
+      "x": 315,
+      "y": 315,
+      "width": 69,
+      "height": 90,
+      "points": [
+        [
+          315,
+          344
+        ],
+        [
+          317,
+          334
+        ],
+        [
+          330,
+          328
+        ],
+        [
+          334,
+          318
+        ],
+        [
+          349,
+          315
+        ],
+        [
+          365,
+          322
+        ],
+        [
+          376,
+          336
+        ],
+        [
+          383,
+          349
+        ],
+        [
+          376,
+          365
+        ],
+        [
+          378,
+          375
+        ],
+        [
+          383,
+          385
+        ],
+        [
+          379,
+          400
+        ],
+        [
+          352,
+          404
+        ],
+        [
+          328,
+          399
+        ],
+        [
+          326,
+          384
+        ],
+        [
+          333,
+          372
+        ],
+        [
+          322,
+          364
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "captain",
+      "x": 288,
+      "y": 568,
+      "width": 69,
+      "height": 94,
+      "points": [
+        [
+          290,
+          589
+        ],
+        [
+          299,
+          576
+        ],
+        [
+          313,
+          568
+        ],
+        [
+          334,
+          569
+        ],
+        [
+          346,
+          580
+        ],
+        [
+          350,
+          596
+        ],
+        [
+          345,
+          606
+        ],
+        [
+          356,
+          620
+        ],
+        [
+          355,
+          639
+        ],
+        [
+          344,
+          649
+        ],
+        [
+          343,
+          658
+        ],
+        [
+          317,
+          661
+        ],
+        [
+          298,
+          656
+        ],
+        [
+          299,
+          643
+        ],
+        [
+          288,
+          630
+        ],
+        [
+          288,
+          609
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "farmer",
+      "x": 186,
+      "y": 718,
+      "width": 85,
+      "height": 107,
+      "points": [
+        [
+          188,
+          741
+        ],
+        [
+          198,
+          731
+        ],
+        [
+          222,
+          718
+        ],
+        [
+          244,
+          721
+        ],
+        [
+          253,
+          732
+        ],
+        [
+          269,
+          738
+        ],
+        [
+          267,
+          750
+        ],
+        [
+          258,
+          754
+        ],
+        [
+          260,
+          777
+        ],
+        [
+          270,
+          783
+        ],
+        [
+          269,
+          798
+        ],
+        [
+          255,
+          802
+        ],
+        [
+          255,
+          816
+        ],
+        [
+          242,
+          824
+        ],
+        [
+          217,
+          823
+        ],
+        [
+          205,
+          816
+        ],
+        [
+          209,
+          800
+        ],
+        [
+          199,
+          794
+        ],
+        [
+          198,
+          774
+        ],
+        [
+          207,
+          763
+        ],
+        [
+          198,
+          756
+        ],
+        [
+          186,
+          752
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "merchant",
+      "x": 1106,
+      "y": 508,
+      "width": 65,
+      "height": 62,
+      "points": [
+        [
+          1106,
+          523
+        ],
+        [
+          1115,
+          513
+        ],
+        [
+          1126,
+          508
+        ],
+        [
+          1139,
+          510
+        ],
+        [
+          1145,
+          516
+        ],
+        [
+          1160,
+          513
+        ],
+        [
+          1170,
+          522
+        ],
+        [
+          1165,
+          535
+        ],
+        [
+          1154,
+          540
+        ],
+        [
+          1151,
+          553
+        ],
+        [
+          1160,
+          560
+        ],
+        [
+          1154,
+          569
+        ],
+        [
+          1127,
+          565
+        ],
+        [
+          1116,
+          561
+        ],
+        [
+          1117,
+          547
+        ],
+        [
+          1109,
+          541
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "blacksmith",
+      "x": 1169,
+      "y": 791,
+      "width": 77,
+      "height": 118,
+      "points": [
+        [
+          1169,
+          815
+        ],
+        [
+          1175,
+          805
+        ],
+        [
+          1185,
+          801
+        ],
+        [
+          1191,
+          791
+        ],
+        [
+          1207,
+          792
+        ],
+        [
+          1229,
+          799
+        ],
+        [
+          1235,
+          816
+        ],
+        [
+          1243,
+          826
+        ],
+        [
+          1245,
+          848
+        ],
+        [
+          1234,
+          863
+        ],
+        [
+          1227,
+          878
+        ],
+        [
+          1236,
+          889
+        ],
+        [
+          1234,
+          902
+        ],
+        [
+          1212,
+          908
+        ],
+        [
+          1187,
+          902
+        ],
+        [
+          1183,
+          890
+        ],
+        [
+          1188,
+          875
+        ],
+        [
+          1176,
+          867
+        ],
+        [
+          1176,
+          854
+        ],
+        [
+          1169,
+          840
+        ]
+      ],
+      "source": "imagegen cleaned transparent character; source identity from img.png; no terrain pixels; original registered owner bounds retained"
+    },
+    {
+      "id": "boat",
+      "x": 426,
+      "y": 870,
+      "width": 164,
+      "height": 144,
+      "points": [
+        [
+          426,
+          950
+        ],
+        [
+          452,
+          939
+        ],
+        [
+          488,
+          870
+        ],
+        [
+          491,
+          870
+        ],
+        [
+          492,
+          882
+        ],
+        [
+          539,
+          930
+        ],
+        [
+          540,
+          950
+        ],
+        [
+          589,
+          951
+        ],
+        [
+          586,
+          975
+        ],
+        [
+          563,
+          993
+        ],
+        [
+          537,
+          1008
+        ],
+        [
+          496,
+          1013
+        ],
+        [
+          462,
+          1006
+        ],
+        [
+          438,
+          992
+        ],
+        [
+          427,
+          973
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    },
+    {
+      "id": "mill-sails",
+      "x": 1009,
+      "y": 1,
+      "width": 166,
+      "height": 173,
+      "points": [
+        [
+          1013,
+          19
+        ],
+        [
+          1039,
+          1
+        ],
+        [
+          1094,
+          70
+        ],
+        [
+          1151,
+          30
+        ],
+        [
+          1174,
+          70
+        ],
+        [
+          1112,
+          107
+        ],
+        [
+          1150,
+          151
+        ],
+        [
+          1125,
+          173
+        ],
+        [
+          1081,
+          119
+        ],
+        [
+          1031,
+          155
+        ],
+        [
+          1009,
+          124
+        ],
+        [
+          1061,
+          87
+        ]
+      ],
+      "source": "observed pixels; image-guided polygon matte"
+    }
+  ]
+}
